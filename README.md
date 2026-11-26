@@ -2,7 +2,7 @@
 
 A minimal automatic differentiation library built from scratch in NumPy, written to learn the fundamentals of how machine learning frameworks like PyTorch work under the hood.
 
-This is a learning project, not a production library. The goal was to implement reverse-mode autodiff myself, including the calculus behind it, rather than to build something fast or feature-complete.
+This is a learning project, not a production library. The goal was to implement reverse-mode autodiff myself, including the calculus behind it, rather than to build something fast or feature-complete. Inspired by Andrej Karpathy's [micrograd](https://github.com/karpathy/micrograd).
 
 ## What it does
 
@@ -40,4 +40,4 @@ print(b.grad)  # d(out)/db = a.data
 
 ---
 
-*This README was written with the help of generative AI.*
+_[`demo.ipynb`](demo.ipynb) and this README were written with the help of generative AI._
